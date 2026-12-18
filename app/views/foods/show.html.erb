@@ -1,0 +1,6 @@
+<%= link_to "Back to main", root_path %>
+
+<h1><%= @food.name.titleize %></h1>
+<p><%= @food.short_description %></p>
+<p><%= @food.long_description %></p>
+<p>Rating: <%= @food.rating.value %> [<%= @food.rating.description %>]</p>
