@@ -3,7 +3,7 @@ class FoodLookup
   def initialize(name) = @name = name.to_s.downcase.strip.gsub(/\s+/, " ").unicode_normalize(:nfc)
   def call
     normalized_name = @name
-    Food.find_by(name: @name) || fetch_and_cache
+    Food.find_by("LOWER(name) = ?", normalized_name) || fetch_and_cache
   end
 
   private

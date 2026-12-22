@@ -1,0 +1,7 @@
+<turbo-frame id="food_results">
+  <ul>
+    <% @foods.each do |food| %>
+    <li><%= link_to food.name, food, data: { turbo_frame: "_top" } %></li>
+    <% end %>
+  </ul>
+</turbo-frame>

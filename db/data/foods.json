@@ -1,0 +1,2074 @@
+[
+  {
+    "name": "Garlic",
+    "short_description": "Very high in fructans and a common FODMAP trigger.",
+    "long_description": "Garlic contains concentrated fructans and can trigger symptoms even in relatively small quantities. It is commonly found in sauces, marinades, dressings, seasoning blends, and prepared foods. Garlic-infused oil is generally a suitable alternative because fructans are water-soluble rather than oil-soluble.",
+    "rating_value": 5,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Onion (white)",
+    "short_description": "Very high in fructans and commonly problematic.",
+    "long_description": "White onions contain substantial fructans, which are poorly absorbed and readily fermented by intestinal bacteria. Both raw and cooked onions can be problematic. Cooking does not reliably eliminate their FODMAP content.",
+    "rating_value": 5,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Onion (red)",
+    "short_description": "High in fructans, similar to other onion varieties.",
+    "long_description": "Red onions contain fructans and can trigger bloating, gas, and diarrhea in sensitive individuals. They are frequently used in salads, sandwiches, and prepared foods. Cooking does not reliably remove their fructans.",
+    "rating_value": 5,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Shallots",
+    "short_description": "High in fructans, even in relatively small portions.",
+    "long_description": "Shallots belong to the allium family and contain concentrated fructans. They are frequently used in sauces, dressings, and restaurant meals, where even modest quantities may contribute to overall FODMAP intake.",
+    "rating_value": 5,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Leeks (white bulb)",
+    "short_description": "High in fructans, particularly in the bulb portion.",
+    "long_description": "The white portion of leeks contains significant fructans. The green leaves generally contain less and can be a more suitable alternative in low-FODMAP cooking.",
+    "rating_value": 4,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Scallions (green tops)",
+    "short_description": "Generally low in FODMAPs when using the green portion.",
+    "long_description": "The green leaves of scallions are generally a suitable low-FODMAP substitute for onion flavor. The white bulb contains more fructans and should be treated differently.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Scallions (white bulbs)",
+    "short_description": "Contain fructans and may trigger symptoms.",
+    "long_description": "The white bulb portion of scallions contains fructans, making it less suitable than the green leaves for individuals following a low-FODMAP diet.",
+    "rating_value": 3,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Asparagus",
+    "short_description": "High in fructans in typical portions.",
+    "long_description": "Asparagus contains fructans and can contribute to gas and bloating. FODMAP content varies with serving size, so smaller quantities may be better tolerated.",
+    "rating_value": 4,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Artichoke",
+    "short_description": "High in fructans and potentially difficult to digest.",
+    "long_description": "Artichokes contain significant fructans, making typical servings unsuitable during strict FODMAP elimination. Jerusalem artichokes are also particularly rich in fermentable carbohydrates.",
+    "rating_value": 5,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Brussels Sprouts",
+    "short_description": "Can contain moderate amounts of fructans depending on portion.",
+    "long_description": "Brussels sprouts contain fermentable carbohydrates, including fructans. Smaller portions may be tolerated, while larger servings can increase the likelihood of gas and bloating.",
+    "rating_value": 3,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Broccoli (florets)",
+    "short_description": "Generally low FODMAP in moderate portions.",
+    "long_description": "Broccoli florets are generally better tolerated than broccoli stems. Larger servings may increase fermentable carbohydrate exposure, so portion size remains important.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Broccoli (stems)",
+    "short_description": "Can contain more FODMAPs than broccoli florets.",
+    "long_description": "Broccoli stems can contain higher concentrations of fermentable carbohydrates than the florets. Large servings may contribute to bloating and gas.",
+    "rating_value": 2,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Cauliflower",
+    "short_description": "High in mannitol and potentially problematic.",
+    "long_description": "Cauliflower contains mannitol, a poorly absorbed polyol. Typical portions can be high FODMAP, potentially causing gas, bloating, and diarrhea in susceptible individuals.",
+    "rating_value": 4,
+    "category_codes": ["mannitol"]
+  },
+  {
+    "name": "Mushrooms (button)",
+    "short_description": "High in mannitol.",
+    "long_description": "Common button mushrooms contain mannitol, a fermentable sugar alcohol that can cause gastrointestinal symptoms. Cooking does not reliably eliminate the mannitol.",
+    "rating_value": 4,
+    "category_codes": ["mannitol"]
+  },
+  {
+    "name": "Mushrooms (shiitake)",
+    "short_description": "Can be high in mannitol and other fermentable carbohydrates.",
+    "long_description": "Shiitake mushrooms contain fermentable carbohydrates and can be problematic in typical servings. Dried and fresh varieties may differ in concentration and serving size.",
+    "rating_value": 4,
+    "category_codes": ["mannitol"]
+  },
+  {
+    "name": "Oyster Mushrooms",
+    "short_description": "Generally a lower-FODMAP mushroom alternative.",
+    "long_description": "Oyster mushrooms are generally considered a suitable alternative to button mushrooms in moderate servings. They are included among Monash's lower-FODMAP vegetable options.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Celery",
+    "short_description": "Contains mannitol and can become problematic in larger portions.",
+    "long_description": "Celery contains mannitol, which can be poorly absorbed and fermented in the intestine. Even moderate portions may be problematic for some individuals.",
+    "rating_value": 3,
+    "category_codes": ["mannitol"]
+  },
+  {
+    "name": "Green Peas",
+    "short_description": "Contain GOS and may be high FODMAP in typical servings.",
+    "long_description": "Green peas contain galacto-oligosaccharides and other fermentable carbohydrates. Larger servings may contribute to gas, bloating, and altered bowel movements.",
+    "rating_value": 4,
+    "category_codes": ["gos"]
+  },
+  {
+    "name": "Snow Peas",
+    "short_description": "Generally lower FODMAP in controlled portions.",
+    "long_description": "Snow peas can be included in a low-FODMAP diet in appropriate servings. Larger quantities may increase fermentable carbohydrate exposure.",
+    "rating_value": 2,
+    "category_codes": []
+  },
+  {
+    "name": "Green Beans",
+    "short_description": "Generally low FODMAP in standard portions.",
+    "long_description": "Green beans are a suitable low-FODMAP vegetable in typical servings. They provide fiber without substantial amounts of the major FODMAP carbohydrates.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Carrots",
+    "short_description": "Low FODMAP and generally well tolerated.",
+    "long_description": "Carrots contain very little fermentable carbohydrate and are generally suitable even in relatively generous servings. They are a useful staple for low-FODMAP meals.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Potatoes",
+    "short_description": "Naturally low FODMAP and generally well tolerated.",
+    "long_description": "Plain white potatoes contain very little FODMAP carbohydrate. Boiled, baked, and roasted potatoes are generally suitable. Added garlic, onion, cream, or other ingredients can change the overall classification.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Sweet Potatoes",
+    "short_description": "Contain mannitol and become problematic in larger servings.",
+    "long_description": "Sweet potatoes contain mannitol. Small portions can be suitable, but larger servings can exceed low-FODMAP thresholds and contribute to bloating and gas.",
+    "rating_value": 3,
+    "category_codes": ["mannitol"]
+  },
+  {
+    "name": "Spinach",
+    "short_description": "Low FODMAP and generally well tolerated.",
+    "long_description": "Fresh spinach is naturally low in FODMAPs and can be included in salads, cooked dishes, and smoothies. It provides fiber and micronutrients without substantial fermentable carbohydrates.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Lettuce",
+    "short_description": "Low FODMAP and generally safe.",
+    "long_description": "Most common lettuce varieties are low in FODMAPs. Lettuce can be used freely in ordinary meal portions, although dressings and toppings may introduce problematic ingredients.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Cucumber",
+    "short_description": "Low FODMAP and generally well tolerated.",
+    "long_description": "Cucumber contains very little fermentable carbohydrate and is generally suitable for individuals following a low-FODMAP diet.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Zucchini",
+    "short_description": "Low FODMAP in smaller portions but potentially problematic in larger servings.",
+    "long_description": "Zucchini contains fermentable carbohydrates that can become significant as portion size increases. Moderate servings are generally more appropriate than large portions.",
+    "rating_value": 2,
+    "category_codes": []
+  },
+  {
+    "name": "Eggplant",
+    "short_description": "Generally low FODMAP in typical portions.",
+    "long_description": "Eggplant is a suitable low-FODMAP vegetable in standard servings. Preparation methods and added ingredients are more likely to affect tolerance than the eggplant itself.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Bell Pepper (Green)",
+    "short_description": "Generally low FODMAP.",
+    "long_description": "Green bell peppers are generally suitable in standard servings. They are a useful substitute for higher-FODMAP vegetables in salads and cooked meals.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Bell Pepper (Red)",
+    "short_description": "Can contain excess fructose in typical servings.",
+    "long_description": "Red bell peppers may contain higher levels of fermentable carbohydrates than green varieties. Portion size matters, and typical servings may be less suitable for sensitive individuals.",
+    "rating_value": 3,
+    "category_codes": ["excess_fructose"]
+  },
+  {
+    "name": "Tomatoes",
+    "short_description": "Generally low FODMAP in moderate servings.",
+    "long_description": "Fresh tomatoes are generally suitable in moderate servings. Larger quantities and certain varieties or processed products may have different FODMAP profiles.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Cherry Tomatoes",
+    "short_description": "Can become higher FODMAP in larger servings.",
+    "long_description": "Cherry tomatoes are generally suitable in smaller quantities, but larger servings can increase FODMAP exposure. Portion size should be considered.",
+    "rating_value": 2,
+    "category_codes": []
+  },
+  {
+    "name": "Corn",
+    "short_description": "Generally low FODMAP in moderate portions.",
+    "long_description": "Sweet corn contains fermentable carbohydrates, but moderate portions can be suitable. Larger servings may increase FODMAP exposure.",
+    "rating_value": 2,
+    "category_codes": []
+  },
+  {
+    "name": "Beets",
+    "short_description": "Can contain moderate amounts of fructans in larger portions.",
+    "long_description": "Beets contain fermentable carbohydrates, including fructans. Smaller servings may be tolerated better than larger portions.",
+    "rating_value": 2,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Cabbage (Green)",
+    "short_description": "Generally low FODMAP in moderate servings.",
+    "long_description": "Green cabbage can be included in moderate portions. Larger servings may increase fermentable carbohydrate intake and contribute to bloating.",
+    "rating_value": 2,
+    "category_codes": []
+  },
+  {
+    "name": "Cabbage (Red)",
+    "short_description": "Generally low FODMAP in moderate portions.",
+    "long_description": "Red cabbage is generally suitable in moderate servings, although large portions can contribute to gas and digestive discomfort.",
+    "rating_value": 2,
+    "category_codes": []
+  },
+  {
+    "name": "Kale",
+    "short_description": "Low FODMAP in typical servings.",
+    "long_description": "Kale is generally low in FODMAPs and provides substantial fiber. Standard portions are typically appropriate for a low-FODMAP diet.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Bok Choy",
+    "short_description": "Low FODMAP and generally well tolerated.",
+    "long_description": "Bok choy is a suitable low-FODMAP vegetable in typical servings. It can be used in stir-fries, soups, and salads.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Asparagus Beans",
+    "short_description": "FODMAP content depends on variety and portion.",
+    "long_description": "Long beans and similar varieties have variable fermentable carbohydrate content. Their classification should not automatically be assumed to match ordinary green beans.",
+    "rating_value": 0,
+    "category_codes": []
+  },
+  {
+    "name": "Apples",
+    "short_description": "High in excess fructose and sorbitol.",
+    "long_description": "Apples contain both excess fructose and sorbitol, making them a common source of FODMAP-related symptoms. They can contribute to gas, bloating, abdominal discomfort, and diarrhea in sensitive individuals.",
+    "rating_value": 5,
+    "category_codes": ["excess_fructose", "sorbitol"]
+  },
+  {
+    "name": "Apple Juice",
+    "short_description": "High in excess fructose and commonly problematic.",
+    "long_description": "Apple juice concentrates the sugars found in apples, including excess fructose and sorbitol. Because it is consumed as a liquid, it can deliver a substantial fermentable carbohydrate load quickly.",
+    "rating_value": 5,
+    "category_codes": ["excess_fructose", "sorbitol"]
+  },
+  {
+    "name": "Pears",
+    "short_description": "High in excess fructose and sorbitol.",
+    "long_description": "Pears contain significant quantities of excess fructose and sorbitol. They are commonly associated with digestive symptoms in individuals with IBS.",
+    "rating_value": 5,
+    "category_codes": ["excess_fructose", "sorbitol"]
+  },
+  {
+    "name": "Mango",
+    "short_description": "High in excess fructose.",
+    "long_description": "Mango contains more fructose than glucose in typical servings. This imbalance can result in incomplete absorption and increased intestinal fermentation.",
+    "rating_value": 4,
+    "category_codes": ["excess_fructose"]
+  },
+  {
+    "name": "Watermelon",
+    "short_description": "Contains excess fructose and mannitol.",
+    "long_description": "Watermelon contains both excess fructose and mannitol. Typical servings can be high FODMAP, although smaller portions may be better tolerated.",
+    "rating_value": 4,
+    "category_codes": ["excess_fructose", "mannitol"]
+  },
+  {
+    "name": "Peaches",
+    "short_description": "Contain sorbitol and excess fructose.",
+    "long_description": "Peaches contain fermentable sugars, particularly sorbitol and excess fructose. Typical portions can be problematic for people with IBS.",
+    "rating_value": 4,
+    "category_codes": ["sorbitol", "excess_fructose"]
+  },
+  {
+    "name": "Nectarines",
+    "short_description": "High in sorbitol and potentially excess fructose.",
+    "long_description": "Nectarines contain polyols and excess fructose. They can contribute to bloating and diarrhea, particularly in larger servings.",
+    "rating_value": 4,
+    "category_codes": ["sorbitol", "excess_fructose"]
+  },
+  {
+    "name": "Plums",
+    "short_description": "High in sorbitol.",
+    "long_description": "Plums contain substantial sorbitol, a poorly absorbed sugar alcohol. They are also commonly used in products intended to promote bowel movements because of their laxative effects.",
+    "rating_value": 4,
+    "category_codes": ["sorbitol"]
+  },
+  {
+    "name": "Prunes",
+    "short_description": "High in sorbitol and potentially strongly laxative.",
+    "long_description": "Prunes are dried plums and contain concentrated sorbitol. They can stimulate bowel movements and may cause gas, cramping, and diarrhea in sensitive individuals.",
+    "rating_value": 5,
+    "category_codes": ["sorbitol"]
+  },
+  {
+    "name": "Cherries",
+    "short_description": "Contain sorbitol and can be high FODMAP.",
+    "long_description": "Cherries contain sorbitol and other fermentable carbohydrates. Typical servings can be problematic, particularly for individuals sensitive to polyols.",
+    "rating_value": 4,
+    "category_codes": ["sorbitol"]
+  },
+  {
+    "name": "Apricots",
+    "short_description": "Contain sorbitol and may trigger digestive symptoms.",
+    "long_description": "Apricots contain sorbitol, which can be incompletely absorbed and fermented in the intestine. Dried apricots may provide a particularly concentrated source.",
+    "rating_value": 4,
+    "category_codes": ["sorbitol"]
+  },
+  {
+    "name": "Dried Apricots",
+    "short_description": "Concentrated source of sorbitol.",
+    "long_description": "Drying concentrates the sugars in apricots, including sorbitol. Even relatively small quantities can provide substantial polyol exposure.",
+    "rating_value": 5,
+    "category_codes": ["sorbitol"]
+  },
+  {
+    "name": "Grapes",
+    "short_description": "Generally low FODMAP in moderate servings.",
+    "long_description": "Grapes are generally suitable in moderate servings. Very large quantities may increase total sugar intake and can be less well tolerated by some individuals.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Strawberries",
+    "short_description": "Low FODMAP in typical servings.",
+    "long_description": "Strawberries are generally well tolerated and are a useful low-FODMAP fruit. They provide fiber and vitamin C without significant amounts of the major FODMAP groups in standard servings.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Blueberries",
+    "short_description": "Generally low FODMAP in moderate portions.",
+    "long_description": "Blueberries are a suitable low-FODMAP fruit in controlled servings. Larger quantities can increase fermentable carbohydrate exposure.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Raspberries",
+    "short_description": "Generally low FODMAP in moderate servings.",
+    "long_description": "Raspberries can be included in low-FODMAP diets in appropriate portions. Larger servings may increase fermentable carbohydrate exposure.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Blackberries",
+    "short_description": "High in sorbitol in typical servings.",
+    "long_description": "Blackberries contain sorbitol and can be problematic for individuals sensitive to polyols. Smaller servings may be tolerated better.",
+    "rating_value": 4,
+    "category_codes": ["sorbitol"]
+  },
+  {
+    "name": "Banana (firm, unripe)",
+    "short_description": "Generally low FODMAP and a suitable fruit choice.",
+    "long_description": "Firm, unripe bananas are generally low in FODMAPs and are suitable in standard servings. Their carbohydrate composition differs from that of fully ripe bananas.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Banana (ripe)",
+    "short_description": "Can contain higher FODMAP levels than firm bananas.",
+    "long_description": "As bananas ripen, their carbohydrate composition changes. Ripe bananas may contain higher concentrations of fermentable carbohydrates than firm bananas, making portion size and ripeness relevant to tolerance.",
+    "rating_value": 2,
+    "category_codes": []
+  },
+  {
+    "name": "Kiwi",
+    "short_description": "Low FODMAP and generally well tolerated.",
+    "long_description": "Kiwi fruit is a suitable low-FODMAP fruit in typical servings. It also contains fiber and may support normal bowel function.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Orange",
+    "short_description": "Low FODMAP in typical servings.",
+    "long_description": "Oranges contain relatively little fermentable carbohydrate and are generally suitable in a low-FODMAP diet. Whole fruit is generally preferable to large quantities of juice.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Mandarin",
+    "short_description": "Low FODMAP and generally well tolerated.",
+    "long_description": "Mandarins are a suitable low-FODMAP citrus fruit in ordinary servings. They provide vitamin C without significant quantities of problematic FODMAP carbohydrates.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Pineapple",
+    "short_description": "Generally low FODMAP in standard servings.",
+    "long_description": "Fresh pineapple is generally suitable in moderate portions. Large quantities may increase total sugar intake, but typical servings contain relatively little of the major FODMAP carbohydrates.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Papaya",
+    "short_description": "Generally low FODMAP in moderate servings.",
+    "long_description": "Papaya is generally a suitable low-FODMAP fruit. It provides fiber and natural sugars without substantial quantities of the major FODMAP groups in typical portions.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Cantaloupe",
+    "short_description": "Low FODMAP in moderate portions.",
+    "long_description": "Cantaloupe is generally suitable in controlled servings. Monash identifies approximately 120 grams as a low-FODMAP serving.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Honeydew Melon",
+    "short_description": "Can contain excess fructose in larger portions.",
+    "long_description": "Honeydew melon contains fermentable sugars, including excess fructose in some servings. Portion size should be controlled.",
+    "rating_value": 2,
+    "category_codes": ["excess_fructose"]
+  },
+  {
+    "name": "Grapefruit",
+    "short_description": "FODMAP content can vary with serving size.",
+    "long_description": "Grapefruit may be tolerated in smaller portions, but larger servings can increase fermentable carbohydrate intake. Check serving-specific guidance.",
+    "rating_value": 2,
+    "category_codes": []
+  },
+  {
+    "name": "Dates",
+    "short_description": "Dried fruit with potentially significant fermentable carbohydrate content.",
+    "long_description": "Dates contain concentrated sugars and fermentable carbohydrates. Their FODMAP content varies by variety and serving size, making large portions less suitable.",
+    "rating_value": 3,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Raisins",
+    "short_description": "Concentrated dried fruit with portion-dependent FODMAP content.",
+    "long_description": "Raisins contain concentrated sugars due to water removal. Larger portions may contribute significant fermentable carbohydrate exposure.",
+    "rating_value": 3,
+    "category_codes": ["excess_fructose"]
+  },
+  {
+    "name": "Dried Cranberries",
+    "short_description": "Generally portion-dependent and may contain added sweeteners.",
+    "long_description": "Dried cranberries contain concentrated fruit sugars. Commercial products may also contain apple juice concentrate or other high-FODMAP ingredients. Ingredient labels and serving sizes matter.",
+    "rating_value": 2,
+    "category_codes": ["excess_fructose"]
+  },
+  {
+    "name": "Avocado",
+    "short_description": "Contains sorbitol and becomes high FODMAP in larger portions.",
+    "long_description": "Avocado contains sorbitol. Small servings may be tolerated, while larger portions can provide substantial polyol exposure. Monash has demonstrated that its FODMAP rating changes considerably with serving size.",
+    "rating_value": 3,
+    "category_codes": ["sorbitol"]
+  },
+  {
+    "name": "Lemon",
+    "short_description": "Low FODMAP in typical culinary portions.",
+    "long_description": "Lemon juice and lemon flesh are generally low in FODMAPs in ordinary culinary quantities. Their acidity may nevertheless bother individuals with reflux or other gastrointestinal sensitivities.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Lime",
+    "short_description": "Low FODMAP in typical culinary portions.",
+    "long_description": "Lime is generally low in FODMAPs and can be used for flavoring without adding significant fermentable carbohydrates.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Wheat Bread",
+    "short_description": "Contains fructans and may be problematic in typical servings.",
+    "long_description": "Wheat bread contains fructans, which are fermentable carbohydrates associated with IBS symptoms. Some individuals tolerate small portions, and traditional sourdough fermentation may reduce fructan content.",
+    "rating_value": 3,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Whole Wheat Bread",
+    "short_description": "Contains fructans and may provide substantial fermentable carbohydrate.",
+    "long_description": "Whole wheat bread contains fructans and additional fiber. Typical servings may be problematic during FODMAP elimination, although individual tolerance and serving size vary.",
+    "rating_value": 3,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "White Bread",
+    "short_description": "Contains wheat fructans but may be tolerated in smaller servings.",
+    "long_description": "White bread is generally made from wheat flour and contains fructans. Refining removes some fiber but does not reliably eliminate fructans.",
+    "rating_value": 3,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Rye Bread",
+    "short_description": "High in fructans in typical portions.",
+    "long_description": "Rye contains fructans and is commonly problematic for individuals following a low-FODMAP diet. Fermentation may reduce the fructan content of some sourdough rye products.",
+    "rating_value": 4,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Sourdough Spelt Bread",
+    "short_description": "Can be low FODMAP when traditionally fermented.",
+    "long_description": "Traditional sourdough fermentation can reduce fructan content in spelt bread. However, commercial products vary considerably, and not every bread labeled sourdough is suitable.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Gluten-Free Bread",
+    "short_description": "Often low FODMAP but depends on ingredients.",
+    "long_description": "Gluten-free bread may be a useful alternative to wheat bread. However, some products contain inulin, chicory root, honey, apple concentrate, or other high-FODMAP ingredients.",
+    "rating_value": 2,
+    "category_codes": []
+  },
+  {
+    "name": "Wheat Pasta",
+    "short_description": "Contains fructans and may be problematic in larger portions.",
+    "long_description": "Traditional wheat pasta contains fructans. Smaller portions may be tolerated better than larger servings, and gluten-free rice or corn pasta is often a suitable alternative.",
+    "rating_value": 3,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Rice",
+    "short_description": "Naturally low FODMAP and generally well tolerated.",
+    "long_description": "White and brown rice contain very little fermentable carbohydrate and are generally suitable for low-FODMAP diets. Plain rice is a useful staple carbohydrate.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Brown Rice",
+    "short_description": "Low FODMAP and provides additional fiber.",
+    "long_description": "Brown rice is generally low FODMAP and contains more fiber than white rice. Some individuals may experience digestive discomfort from increased fiber even when FODMAP content is low.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Quinoa",
+    "short_description": "Generally low FODMAP in standard portions.",
+    "long_description": "Quinoa is a suitable alternative to wheat-based grains and is generally low FODMAP in typical servings. It also provides fiber and plant-based protein.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Oats",
+    "short_description": "Generally low FODMAP in moderate servings.",
+    "long_description": "Rolled oats are generally suitable in moderate portions. Larger servings may increase fermentable carbohydrate intake, so portion size matters.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Barley",
+    "short_description": "Contains fructans and can be high FODMAP.",
+    "long_description": "Barley contains fructans and other fermentable carbohydrates. It is commonly found in soups, cereals, breads, and malt products.",
+    "rating_value": 4,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Couscous",
+    "short_description": "Wheat-based couscous contains fructans.",
+    "long_description": "Traditional couscous is made from wheat semolina and contains fructans. Typical portions may be problematic during FODMAP elimination.",
+    "rating_value": 3,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Corn Tortillas",
+    "short_description": "Generally low FODMAP when made primarily from corn.",
+    "long_description": "Plain corn tortillas are generally suitable in moderate portions. Wheat flour blends, added inulin, and other ingredients can change their FODMAP profile.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Flour Tortillas",
+    "short_description": "Contain wheat fructans.",
+    "long_description": "Traditional flour tortillas are made with wheat and contain fructans. Large tortillas may provide a substantial amount of fermentable carbohydrate.",
+    "rating_value": 3,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Rice Cakes",
+    "short_description": "Plain rice cakes are generally low FODMAP.",
+    "long_description": "Plain rice cakes contain minimal fermentable carbohydrates. Flavored versions may include onion powder, garlic powder, honey, or high-FODMAP sweeteners.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Wheat Bran",
+    "short_description": "Contains fructans and substantial fermentable fiber.",
+    "long_description": "Wheat bran contains fructans and a high concentration of dietary fiber. Large portions may contribute to gas, bloating, and changes in bowel habits.",
+    "rating_value": 4,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Milk (Cow, Whole)",
+    "short_description": "Contains lactose and can trigger symptoms in lactose-sensitive individuals.",
+    "long_description": "Cow's milk contains lactose, a disaccharide that requires lactase for digestion. Insufficient lactase activity can lead to incomplete absorption, intestinal fermentation, gas, bloating, and diarrhea. Whole milk also contains substantial fat.",
+    "rating_value": 4,
+    "category_codes": ["lactose", "high_fat"]
+  },
+  {
+    "name": "Milk (Cow, 2%)",
+    "short_description": "Contains lactose but less fat than whole milk.",
+    "long_description": "Reduced-fat cow's milk still contains lactose and can cause symptoms in individuals with lactose malabsorption. Its lower fat content does not remove the lactose-related FODMAP concern.",
+    "rating_value": 3,
+    "category_codes": ["lactose"]
+  },
+  {
+    "name": "Skim Milk",
+    "short_description": "Contains lactose despite having very little fat.",
+    "long_description": "Skim milk retains essentially the same lactose content as whole milk. Individuals with lactose intolerance may experience symptoms despite its reduced fat content.",
+    "rating_value": 3,
+    "category_codes": ["lactose"]
+  },
+  {
+    "name": "Lactose-Free Milk",
+    "short_description": "Low FODMAP alternative to regular cow's milk.",
+    "long_description": "Lactose-free milk has been treated with lactase to break lactose into simpler sugars. It retains dairy proteins but generally avoids the lactose-related FODMAP issue.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Heavy Cream",
+    "short_description": "High in fat and contains some lactose.",
+    "long_description": "Heavy cream contains substantial fat and smaller amounts of lactose than regular milk. Large servings can be problematic because of their fat content, even when lactose exposure is relatively low.",
+    "rating_value": 3,
+    "category_codes": ["high_fat"]
+  },
+  {
+    "name": "Half-and-Half",
+    "short_description": "Contains lactose and moderate amounts of fat.",
+    "long_description": "Half-and-half combines milk and cream, providing both lactose and fat. Larger servings may trigger symptoms through lactose malabsorption or fat-related digestive responses.",
+    "rating_value": 3,
+    "category_codes": ["lactose", "high_fat"]
+  },
+  {
+    "name": "Butter",
+    "short_description": "Very low in lactose but high in fat.",
+    "long_description": "Butter contains minimal lactose because most milk solids have been removed. However, it is predominantly fat, which may stimulate intestinal activity and worsen symptoms in some people with IBS-D.",
+    "rating_value": 2,
+    "category_codes": ["high_fat"]
+  },
+  {
+    "name": "Cheddar Cheese",
+    "short_description": "Very low in lactose and generally low FODMAP.",
+    "long_description": "Aged cheddar contains very little lactose because much of it is removed during cheese production and aging. Typical servings are generally suitable for individuals with lactose intolerance, although fat content can still matter.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Parmesan Cheese",
+    "short_description": "Very low in lactose and generally low FODMAP.",
+    "long_description": "Aged Parmesan contains minimal lactose and is generally suitable in ordinary servings. Its fat content may be relevant when consumed in large quantities.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Mozzarella Cheese",
+    "short_description": "Contains some lactose, with content varying by variety.",
+    "long_description": "Mozzarella contains variable amounts of lactose depending on its production method and moisture content. Fresh mozzarella generally contains more lactose than aged hard cheeses.",
+    "rating_value": 2,
+    "category_codes": ["lactose"]
+  },
+  {
+    "name": "Feta Cheese",
+    "short_description": "Generally low FODMAP in moderate servings.",
+    "long_description": "Feta is generally suitable in controlled servings because it contains relatively little lactose. Its salt and fat content may be relevant to other dietary considerations.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Cottage Cheese",
+    "short_description": "Contains lactose and may be problematic.",
+    "long_description": "Cottage cheese contains lactose, with amounts varying by brand and production method. Lactose-sensitive individuals may experience symptoms, particularly with larger servings.",
+    "rating_value": 3,
+    "category_codes": ["lactose"]
+  },
+  {
+    "name": "Cream Cheese",
+    "short_description": "Contains lactose and substantial fat.",
+    "long_description": "Cream cheese contains lactose and fat. Typical servings may be problematic for individuals with lactose intolerance or sensitivity to high-fat foods.",
+    "rating_value": 3,
+    "category_codes": ["lactose", "high_fat"]
+  },
+  {
+    "name": "Greek Yogurt",
+    "short_description": "Contains variable lactose depending on straining and processing.",
+    "long_description": "Greek yogurt generally contains less lactose than ordinary yogurt because of the straining process. However, it is not necessarily lactose-free, and individual tolerance varies with portion size and brand.",
+    "rating_value": 2,
+    "category_codes": ["lactose"]
+  },
+  {
+    "name": "Regular Yogurt",
+    "short_description": "Contains lactose and may trigger digestive symptoms.",
+    "long_description": "Regular yogurt contains lactose, although live bacterial cultures may help digest some of it. Lactose-sensitive individuals may still experience symptoms, particularly with larger servings.",
+    "rating_value": 3,
+    "category_codes": ["lactose"]
+  },
+  {
+    "name": "Ice Cream",
+    "short_description": "Contains lactose and substantial fat.",
+    "long_description": "Traditional ice cream combines lactose with substantial fat. Both factors can contribute to gastrointestinal symptoms, particularly in individuals with IBS-D or lactose malabsorption.",
+    "rating_value": 4,
+    "category_codes": ["lactose", "high_fat"]
+  },
+  {
+    "name": "Condensed Milk",
+    "short_description": "Highly concentrated source of lactose.",
+    "long_description": "Sweetened condensed milk contains concentrated milk sugars and substantial lactose. Its high sugar concentration and dairy content make it a potentially significant digestive trigger.",
+    "rating_value": 5,
+    "category_codes": ["lactose"]
+  },
+  {
+    "name": "Whey Protein Concentrate",
+    "short_description": "May contain significant lactose depending on concentration.",
+    "long_description": "Whey protein concentrate retains varying amounts of lactose. Some products contain enough lactose to trigger symptoms in sensitive individuals, especially at larger serving sizes.",
+    "rating_value": 3,
+    "category_codes": ["lactose"]
+  },
+  {
+    "name": "Whey Protein Isolate",
+    "short_description": "Generally lower in lactose than whey concentrate.",
+    "long_description": "Whey protein isolate undergoes additional processing that removes most lactose. It is often better tolerated than whey concentrate, although added sweeteners and other ingredients may cause symptoms.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Soy Milk (Whole Soybean)",
+    "short_description": "Can be high in GOS.",
+    "long_description": "Soy milk made from whole soybeans retains galacto-oligosaccharides that can be poorly absorbed and fermented by intestinal bacteria. This can cause gas and bloating.",
+    "rating_value": 4,
+    "category_codes": ["gos"]
+  },
+  {
+    "name": "Soy Milk (Soy Protein)",
+    "short_description": "Generally low FODMAP when made from soy protein.",
+    "long_description": "Soy milk produced from soy protein rather than whole soybeans is generally lower in GOS and can be a suitable low-FODMAP dairy alternative.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Almond Milk",
+    "short_description": "Generally low FODMAP in standard servings.",
+    "long_description": "Almond milk is generally a suitable low-FODMAP alternative to dairy milk. Commercial formulations should be checked for added inulin, chicory root, or other fermentable ingredients.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Oat Milk",
+    "short_description": "Can contain fructans and other fermentable carbohydrates.",
+    "long_description": "Oat milk has variable FODMAP content depending on processing and serving size. Commercial products can contain concentrated oat carbohydrates and added ingredients that affect tolerance.",
+    "rating_value": 2,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Coconut Milk (Canned)",
+    "short_description": "High in fat and potentially problematic in larger servings.",
+    "long_description": "Canned coconut milk contains substantial fat. Smaller servings may be tolerated, but larger portions can contribute to gastrointestinal symptoms through fat-related mechanisms.",
+    "rating_value": 3,
+    "category_codes": ["high_fat"]
+  },
+  {
+    "name": "Eggs",
+    "short_description": "Naturally free of FODMAP carbohydrates.",
+    "long_description": "Eggs contain virtually no fermentable carbohydrates and are generally suitable for low-FODMAP diets. Preparation methods involving butter, cream, milk, onion, or garlic can change the overall meal classification.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Chicken Breast",
+    "short_description": "Naturally FODMAP-free when plain and unseasoned.",
+    "long_description": "Plain chicken breast contains protein and fat but no meaningful FODMAP carbohydrates. Commercial marinades and seasonings may introduce garlic, onion, honey, or other high-FODMAP ingredients.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Chicken Thigh",
+    "short_description": "Naturally FODMAP-free but generally higher in fat than breast meat.",
+    "long_description": "Plain chicken thigh contains no meaningful FODMAP carbohydrates. Its fat content is generally higher than chicken breast, which may matter for individuals sensitive to fatty meals.",
+    "rating_value": 2,
+    "category_codes": ["high_fat"]
+  },
+  {
+    "name": "Ground Beef (Lean)",
+    "short_description": "Naturally FODMAP-free when unseasoned.",
+    "long_description": "Plain lean ground beef contains no meaningful fermentable carbohydrates. Commercial seasoning packets and prepared patties may contain onion, garlic, or other ingredients that change their classification.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Ground Beef (Regular)",
+    "short_description": "FODMAP-free but potentially high in fat.",
+    "long_description": "Plain regular ground beef does not contain significant FODMAP carbohydrates. Its higher fat content may stimulate gastrointestinal activity and trigger symptoms in individuals sensitive to fatty meals.",
+    "rating_value": 2,
+    "category_codes": ["high_fat"]
+  },
+  {
+    "name": "Steak",
+    "short_description": "Naturally FODMAP-free when prepared plainly.",
+    "long_description": "Unseasoned beef steak contains no meaningful FODMAP carbohydrates. Fatty cuts and added marinades or sauces can introduce separate digestive triggers.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Pork Tenderloin",
+    "short_description": "Naturally FODMAP-free and generally well tolerated.",
+    "long_description": "Plain pork tenderloin contains no significant FODMAP carbohydrates and is relatively lean compared with many pork products. Prepared sauces and marinades may introduce garlic or onion.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Bacon",
+    "short_description": "FODMAP-free in plain form but often high in fat.",
+    "long_description": "Plain bacon contains no meaningful FODMAP carbohydrates. Its fat content can be substantial, and some cured or flavored products include garlic, onion, or other ingredients.",
+    "rating_value": 2,
+    "category_codes": ["high_fat"]
+  },
+  {
+    "name": "Italian Sausage",
+    "short_description": "Often contains garlic and onion and can be high in fat.",
+    "long_description": "Italian sausage frequently includes garlic, onion, fennel, and other seasonings. These ingredients can introduce fructans, while the fat content may independently contribute to symptoms. Recipes vary significantly by manufacturer.",
+    "rating_value": 4,
+    "category_codes": ["fructans", "high_fat"]
+  },
+  {
+    "name": "Hot Dogs",
+    "short_description": "Ingredients vary and may include garlic, onion, and other triggers.",
+    "long_description": "Hot dogs are processed meat products whose ingredients vary. Garlic and onion powders may contribute fructans, while fat content and additives can create additional digestive concerns.",
+    "rating_value": 2,
+    "category_codes": ["fructans", "high_fat"]
+  },
+  {
+    "name": "Turkey Breast",
+    "short_description": "Naturally FODMAP-free when plain.",
+    "long_description": "Plain turkey breast contains no meaningful FODMAP carbohydrates. Processed deli turkey should be checked for garlic, onion, honey, and other added ingredients.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Salmon",
+    "short_description": "Naturally FODMAP-free and rich in healthy fats.",
+    "long_description": "Plain salmon contains no meaningful FODMAP carbohydrates. Its omega-3 fats are beneficial nutritionally, although large fatty meals may still aggravate symptoms in individuals sensitive to dietary fat.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Tuna",
+    "short_description": "Naturally FODMAP-free when plain.",
+    "long_description": "Plain tuna contains no meaningful FODMAP carbohydrates. Canned tuna in water is generally a suitable low-FODMAP protein choice. Added sauces and seasonings should be checked separately.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Shrimp",
+    "short_description": "Naturally FODMAP-free when plain.",
+    "long_description": "Plain shrimp contains no significant fermentable carbohydrates and is generally suitable for low-FODMAP diets. Breaded shrimp, garlic butter, sauces, and marinades can introduce separate triggers.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Cod",
+    "short_description": "Naturally FODMAP-free and relatively low in fat.",
+    "long_description": "Plain cod is a lean protein source without meaningful FODMAP carbohydrates. It is generally suitable for individuals following a low-FODMAP diet.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Scallops",
+    "short_description": "Generally FODMAP-free in plain servings.",
+    "long_description": "Plain scallops contain no meaningful FODMAP carbohydrates. Restaurant preparations may include butter, cream, garlic, and other ingredients that can change the overall digestive profile.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Firm Tofu",
+    "short_description": "Generally low FODMAP and a suitable plant protein.",
+    "long_description": "Firm tofu is made by coagulating soy milk and draining much of the liquid, which removes a substantial portion of the GOS. It is generally suitable in moderate servings.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Silken Tofu",
+    "short_description": "Can contain more GOS than firm tofu.",
+    "long_description": "Silken tofu retains more liquid than firm tofu and may contain higher concentrations of fermentable carbohydrates. Its FODMAP classification depends on production method and serving size.",
+    "rating_value": 2,
+    "category_codes": ["gos"]
+  },
+  {
+    "name": "Tempeh",
+    "short_description": "Generally low FODMAP due to fermentation.",
+    "long_description": "Tempeh is made from fermented soybeans. Fermentation reduces some of the GOS content, making it generally better tolerated than whole soybeans and many other soy products.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Lentils (Canned, Drained)",
+    "short_description": "Contain GOS but can be suitable in small servings.",
+    "long_description": "Lentils contain galacto-oligosaccharides, which can cause gas and bloating. Canning and draining can reduce their GOS content because some fermentable carbohydrates leach into the liquid. Portion size remains important.",
+    "rating_value": 2,
+    "category_codes": ["gos"]
+  },
+  {
+    "name": "Lentils (Dried, Cooked)",
+    "short_description": "Contain GOS and may be high FODMAP in larger servings.",
+    "long_description": "Dried lentils contain significant GOS, which can be fermented by intestinal bacteria. Soaking and cooking may reduce some fermentable carbohydrates, but larger servings remain problematic.",
+    "rating_value": 3,
+    "category_codes": ["gos"]
+  },
+  {
+    "name": "Chickpeas (Canned, Drained)",
+    "short_description": "Contain GOS but can be tolerated in smaller portions.",
+    "long_description": "Canned chickpeas contain GOS, but some of these carbohydrates leach into the canning liquid. Draining and rinsing can reduce their content. Small servings are generally better tolerated than larger portions.",
+    "rating_value": 2,
+    "category_codes": ["gos"]
+  },
+  {
+    "name": "Chickpeas (Dried, Cooked)",
+    "short_description": "High in GOS in typical servings.",
+    "long_description": "Chickpeas contain galacto-oligosaccharides that can be poorly absorbed and fermented in the intestine. Larger servings may cause substantial gas and bloating.",
+    "rating_value": 4,
+    "category_codes": ["gos"]
+  },
+  {
+    "name": "Kidney Beans",
+    "short_description": "High in GOS and potentially problematic.",
+    "long_description": "Kidney beans contain substantial galacto-oligosaccharides. Typical servings can be high FODMAP and may contribute to gas, bloating, and abdominal discomfort.",
+    "rating_value": 4,
+    "category_codes": ["gos"]
+  },
+  {
+    "name": "Black Beans",
+    "short_description": "Contain GOS and may be high FODMAP in larger portions.",
+    "long_description": "Black beans contain fermentable oligosaccharides, particularly GOS. Small servings may be tolerated, but larger portions can increase symptoms.",
+    "rating_value": 3,
+    "category_codes": ["gos"]
+  },
+  {
+    "name": "Pinto Beans",
+    "short_description": "High in GOS and potentially problematic.",
+    "long_description": "Pinto beans contain GOS, which can be fermented by intestinal bacteria. Larger servings can cause gas and bloating, while canned and rinsed versions may have reduced fermentable carbohydrate content.",
+    "rating_value": 4,
+    "category_codes": ["gos"]
+  },
+  {
+    "name": "Navy Beans",
+    "short_description": "High in GOS in typical servings.",
+    "long_description": "Navy beans contain significant GOS and can cause considerable fermentation in the large intestine. They are commonly used in baked beans and soups.",
+    "rating_value": 4,
+    "category_codes": ["gos"]
+  },
+  {
+    "name": "Peanuts",
+    "short_description": "Generally low FODMAP in moderate servings.",
+    "long_description": "Peanuts are generally suitable in moderate portions. Plain roasted peanuts and peanut butter without added high-FODMAP ingredients are useful snack options.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Almonds",
+    "short_description": "Low FODMAP in smaller servings but can become problematic in larger quantities.",
+    "long_description": "Almonds contain GOS and fructans. Smaller servings may be suitable, but larger quantities can increase fermentable carbohydrate exposure.",
+    "rating_value": 2,
+    "category_codes": ["gos", "fructans"]
+  },
+  {
+    "name": "Cashews",
+    "short_description": "High in GOS and fructans.",
+    "long_description": "Cashews contain significant fermentable oligosaccharides, including GOS and fructans. Typical servings can be problematic for people with IBS.",
+    "rating_value": 4,
+    "category_codes": ["gos", "fructans"]
+  },
+  {
+    "name": "Pistachios",
+    "short_description": "High in GOS and fructans.",
+    "long_description": "Pistachios contain fermentable oligosaccharides and can trigger digestive symptoms in typical servings. They are among the nuts commonly identified as high FODMAP.",
+    "rating_value": 4,
+    "category_codes": ["gos", "fructans"]
+  },
+  {
+    "name": "Walnuts",
+    "short_description": "Generally low FODMAP in moderate servings.",
+    "long_description": "Walnuts are generally suitable in moderate portions. They provide healthy fats and fiber without substantial quantities of the major FODMAP groups in typical servings.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Pecans",
+    "short_description": "Generally low FODMAP in moderate servings.",
+    "long_description": "Pecans are generally suitable in moderate servings. Their fat content can still be relevant for individuals who experience symptoms after high-fat meals.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Macadamia Nuts",
+    "short_description": "Low FODMAP and generally well tolerated.",
+    "long_description": "Macadamia nuts are generally suitable for low-FODMAP diets. They contain relatively little fermentable carbohydrate, although their high fat content may affect some individuals.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Pumpkin Seeds",
+    "short_description": "Generally low FODMAP in standard servings.",
+    "long_description": "Pumpkin seeds are generally suitable in moderate portions and provide fiber, protein, and healthy fats.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Chia Seeds",
+    "short_description": "Generally low FODMAP but high in fiber.",
+    "long_description": "Chia seeds are generally suitable in moderate servings. Their high soluble fiber content can affect bowel movements, particularly when intake increases rapidly or hydration is inadequate.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Flaxseeds",
+    "short_description": "Generally low FODMAP but contain substantial fiber.",
+    "long_description": "Flaxseeds are generally suitable in moderate quantities. Their fiber content can influence bowel habits and may contribute to gas when introduced in large quantities.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Sunflower Seeds",
+    "short_description": "Generally low FODMAP in moderate portions.",
+    "long_description": "Sunflower seeds are generally suitable in standard servings. Large quantities may contribute to overall fat and fiber intake.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Honey",
+    "short_description": "High in excess fructose.",
+    "long_description": "Honey contains more fructose than glucose, making it a concentrated source of excess fructose. Even relatively small servings can trigger symptoms in sensitive individuals.",
+    "rating_value": 4,
+    "category_codes": ["excess_fructose"]
+  },
+  {
+    "name": "High Fructose Corn Syrup",
+    "short_description": "Can contain excess fructose and contribute to FODMAP exposure.",
+    "long_description": "High fructose corn syrup contains a greater proportion of fructose than glucose. Products containing it may contribute to excess fructose intake, particularly when consumed in larger quantities.",
+    "rating_value": 3,
+    "category_codes": ["excess_fructose"]
+  },
+  {
+    "name": "Table Sugar",
+    "short_description": "Low FODMAP because sucrose contains balanced glucose and fructose.",
+    "long_description": "Ordinary table sugar is sucrose, which contains glucose and fructose in approximately equal proportions. It is generally low FODMAP in normal serving sizes, although excessive sugar intake may cause other digestive effects.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Maple Syrup",
+    "short_description": "Generally low FODMAP in typical servings.",
+    "long_description": "Pure maple syrup is a suitable low-FODMAP sweetener in moderate portions. Commercial pancake syrups may contain high fructose corn syrup or other additives.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Agave Syrup",
+    "short_description": "High in excess fructose.",
+    "long_description": "Agave syrup contains a high proportion of fructose, often substantially more than glucose. It can be problematic even in relatively small servings.",
+    "rating_value": 5,
+    "category_codes": ["excess_fructose"]
+  },
+  {
+    "name": "Molasses",
+    "short_description": "FODMAP content varies with type and serving size.",
+    "long_description": "Molasses contains several sugars and minerals. Its FODMAP classification depends on the type and amount consumed, so large servings should be approached cautiously.",
+    "rating_value": 2,
+    "category_codes": []
+  },
+  {
+    "name": "Inulin",
+    "short_description": "Highly fermentable fructan fiber and a common IBS trigger.",
+    "long_description": "Inulin is a concentrated fructan fiber frequently added to protein bars, fiber supplements, cereals, and packaged foods. It can cause significant gas, bloating, and discomfort in individuals sensitive to fructans.",
+    "rating_value": 5,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Chicory Root Fiber",
+    "short_description": "Concentrated source of fructans.",
+    "long_description": "Chicory root fiber is rich in inulin and related fructans. It is commonly used as a prebiotic or fiber additive and can cause substantial intestinal fermentation.",
+    "rating_value": 5,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Xylitol",
+    "short_description": "A poorly absorbed sugar alcohol that can cause diarrhea.",
+    "long_description": "Xylitol is a polyol used in sugar-free gum, candy, and other products. It is incompletely absorbed and can cause osmotic effects, gas, bloating, and loose stools.",
+    "rating_value": 5,
+    "category_codes": ["sorbitol"]
+  },
+  {
+    "name": "Sorbitol (Sweetener)",
+    "short_description": "Poorly absorbed polyol that can cause diarrhea.",
+    "long_description": "Sorbitol is a sugar alcohol used in sugar-free foods and naturally present in certain fruits. It can draw water into the intestine and undergo bacterial fermentation, contributing to diarrhea and bloating.",
+    "rating_value": 5,
+    "category_codes": ["sorbitol"]
+  },
+  {
+    "name": "Mannitol (Sweetener)",
+    "short_description": "Poorly absorbed polyol that can trigger gastrointestinal symptoms.",
+    "long_description": "Mannitol is a sugar alcohol used as a sweetener and naturally present in certain vegetables. It can produce osmotic and fermentative effects in the intestine.",
+    "rating_value": 5,
+    "category_codes": ["mannitol"]
+  },
+  {
+    "name": "Erythritol",
+    "short_description": "Sugar alcohol that may cause digestive symptoms in larger quantities.",
+    "long_description": "Erythritol is a polyol that is absorbed more completely than many other sugar alcohols. It is generally less fermentable but can still cause digestive discomfort and osmotic effects in large quantities.",
+    "rating_value": 2,
+    "category_codes": []
+  },
+  {
+    "name": "Maltitol",
+    "short_description": "Poorly absorbed sugar alcohol that can cause diarrhea.",
+    "long_description": "Maltitol is commonly used in sugar-free chocolate and confectionery. It is incompletely absorbed and can produce substantial gastrointestinal symptoms, particularly in larger servings.",
+    "rating_value": 4,
+    "category_codes": ["sorbitol"]
+  },
+  {
+    "name": "Stevia",
+    "short_description": "Generally low FODMAP when used as a pure sweetener.",
+    "long_description": "Pure stevia extract does not contain significant fermentable carbohydrates. Commercial blends may include erythritol, inulin, or other ingredients that change their digestive effects.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Dark Chocolate",
+    "short_description": "Generally low FODMAP in moderate servings.",
+    "long_description": "Dark chocolate is generally suitable in moderate quantities. Larger servings can increase fat and sugar intake, while some products contain milk solids or added high-FODMAP ingredients.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Milk Chocolate",
+    "short_description": "Contains lactose and substantial fat.",
+    "long_description": "Milk chocolate contains dairy ingredients that contribute lactose, along with fat and sugar. Larger servings can trigger symptoms through multiple mechanisms.",
+    "rating_value": 3,
+    "category_codes": ["lactose", "high_fat"]
+  },
+  {
+    "name": "White Chocolate",
+    "short_description": "Contains dairy-derived lactose and substantial fat.",
+    "long_description": "White chocolate contains cocoa butter, milk solids, and sugar. Its lactose content and fat concentration can make larger portions problematic for some individuals.",
+    "rating_value": 3,
+    "category_codes": ["lactose", "high_fat"]
+  },
+  {
+    "name": "Coffee (Black)",
+    "short_description": "Low FODMAP but contains caffeine that can stimulate bowel activity.",
+    "long_description": "Plain black coffee contains virtually no FODMAP carbohydrates. However, caffeine and other coffee compounds can stimulate colonic contractions and increase bowel urgency in susceptible individuals.",
+    "rating_value": 3,
+    "category_codes": ["caffeine"]
+  },
+  {
+    "name": "Decaffeinated Coffee",
+    "short_description": "Low FODMAP and contains substantially less caffeine.",
+    "long_description": "Decaffeinated coffee contains substantially less caffeine than regular coffee, although it is not completely caffeine-free. Other coffee compounds may still stimulate gastrointestinal activity in sensitive individuals.",
+    "rating_value": 2,
+    "category_codes": []
+  },
+  {
+    "name": "Espresso",
+    "short_description": "Low FODMAP but contains concentrated caffeine.",
+    "long_description": "Plain espresso contains no meaningful FODMAP carbohydrates. Its caffeine concentration can stimulate intestinal motility, potentially increasing urgency in individuals with IBS-D.",
+    "rating_value": 3,
+    "category_codes": ["caffeine"]
+  },
+  {
+    "name": "Black Tea",
+    "short_description": "Low FODMAP but contains caffeine.",
+    "long_description": "Plain black tea is generally low FODMAP. Its caffeine content can stimulate bowel activity, although the effect varies by strength and individual sensitivity.",
+    "rating_value": 2,
+    "category_codes": ["caffeine"]
+  },
+  {
+    "name": "Green Tea",
+    "short_description": "Low FODMAP and contains moderate amounts of caffeine.",
+    "long_description": "Plain green tea contains relatively little fermentable carbohydrate. Its caffeine content may stimulate intestinal motility in sensitive individuals.",
+    "rating_value": 2,
+    "category_codes": ["caffeine"]
+  },
+  {
+    "name": "Peppermint Tea",
+    "short_description": "Naturally caffeine-free and generally low FODMAP.",
+    "long_description": "Plain peppermint tea contains little fermentable carbohydrate and is generally suitable for low-FODMAP diets. Peppermint may relax gastrointestinal smooth muscle, although it can worsen reflux in some individuals.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Chamomile Tea",
+    "short_description": "Generally low FODMAP in ordinary servings.",
+    "long_description": "Plain chamomile tea is generally considered suitable in moderate servings. Individual sensitivities to herbal ingredients may still occur.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Energy Drinks",
+    "short_description": "May contain caffeine, sugar alcohols, and other digestive triggers.",
+    "long_description": "Energy drinks vary substantially in composition. Caffeine can stimulate intestinal activity, while sugar alcohols and high-fructose sweeteners may introduce FODMAP-related concerns.",
+    "rating_value": 3,
+    "category_codes": ["caffeine"]
+  },
+  {
+    "name": "Cola",
+    "short_description": "Contains caffeine in many varieties and may stimulate bowel activity.",
+    "long_description": "Regular cola often contains caffeine, sugar, carbonation, and substantial sugar. Diet versions may contain different sweeteners. Caffeine and carbonation can contribute to digestive symptoms even when FODMAP content is low.",
+    "rating_value": 2,
+    "category_codes": ["caffeine"]
+  },
+  {
+    "name": "Diet Soda",
+    "short_description": "May contain caffeine, carbonation, and sugar substitutes.",
+    "long_description": "Diet soda composition varies. Caffeine can stimulate bowel activity, while certain sweeteners may cause gastrointestinal symptoms. Carbonation can contribute to bloating.",
+    "rating_value": 2,
+    "category_codes": ["caffeine"]
+  },
+  {
+    "name": "Orange Juice",
+    "short_description": "Generally low FODMAP in moderate portions.",
+    "long_description": "Orange juice is generally low FODMAP in controlled servings. Larger quantities can provide a substantial sugar load, and acidity may aggravate reflux in some individuals.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Apple Juice",
+    "short_description": "High in excess fructose and sorbitol.",
+    "long_description": "Apple juice contains concentrated fructose and sorbitol. It can deliver a substantial FODMAP load in a relatively small volume and may contribute to loose stools.",
+    "rating_value": 5,
+    "category_codes": ["excess_fructose", "sorbitol"]
+  },
+  {
+    "name": "Beer",
+    "short_description": "Generally low FODMAP in moderate servings but contains alcohol.",
+    "long_description": "Many ordinary beers are relatively low in FODMAPs because fermentation consumes some fermentable carbohydrates. Alcohol can independently irritate the gastrointestinal tract and alter intestinal motility. Wheat-based and specialty beers may have different FODMAP profiles.",
+    "rating_value": 3,
+    "category_codes": ["alcohol"]
+  },
+  {
+    "name": "Red Wine",
+    "short_description": "Generally low FODMAP but contains alcohol.",
+    "long_description": "Red wine is generally low in FODMAPs in moderate servings. Alcohol can independently stimulate intestinal activity and worsen IBS symptoms in sensitive individuals.",
+    "rating_value": 3,
+    "category_codes": ["alcohol"]
+  },
+  {
+    "name": "White Wine",
+    "short_description": "Generally low FODMAP but contains alcohol.",
+    "long_description": "White wine is generally low FODMAP in moderate servings. Alcohol remains an independent digestive trigger, and individual tolerance varies.",
+    "rating_value": 3,
+    "category_codes": ["alcohol"]
+  },
+  {
+    "name": "Champagne",
+    "short_description": "Generally low FODMAP but contains alcohol and carbonation.",
+    "long_description": "Champagne and sparkling wine are generally low FODMAP in moderate servings. Alcohol and carbonation may independently contribute to digestive symptoms.",
+    "rating_value": 3,
+    "category_codes": ["alcohol"]
+  },
+  {
+    "name": "Vodka",
+    "short_description": "Contains no significant FODMAP carbohydrates but contains alcohol.",
+    "long_description": "Plain distilled vodka contains essentially no FODMAP carbohydrates. Alcohol can nevertheless affect gastrointestinal motility and increase symptoms in susceptible individuals. Mixers may introduce additional triggers.",
+    "rating_value": 3,
+    "category_codes": ["alcohol"]
+  },
+  {
+    "name": "Whiskey",
+    "short_description": "FODMAP-free in plain form but contains alcohol.",
+    "long_description": "Plain distilled whiskey contains negligible fermentable carbohydrates. Alcohol remains an independent digestive trigger, particularly when consumed in larger quantities or on an empty stomach.",
+    "rating_value": 3,
+    "category_codes": ["alcohol"]
+  },
+  {
+    "name": "Rum",
+    "short_description": "Generally FODMAP-free in plain distilled form but contains alcohol.",
+    "long_description": "Plain distilled rum contains negligible FODMAP carbohydrates. Flavored varieties and premixed cocktails may contain high-FODMAP sweeteners or fruit concentrates.",
+    "rating_value": 3,
+    "category_codes": ["alcohol"]
+  },
+  {
+    "name": "Hard Cider",
+    "short_description": "Often high in excess fructose and may contain sorbitol.",
+    "long_description": "Apple-based cider can retain fermentable sugars, including excess fructose and sorbitol. Alcohol adds an independent potential digestive trigger.",
+    "rating_value": 4,
+    "category_codes": ["excess_fructose", "sorbitol", "alcohol"]
+  },
+  {
+    "name": "Garlic Powder",
+    "short_description": "Highly concentrated source of fructans.",
+    "long_description": "Garlic powder is made from dehydrated garlic and can provide concentrated fructans in small quantities. It is commonly found in seasoning blends, snack foods, sauces, and restaurant preparations.",
+    "rating_value": 5,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Onion Powder",
+    "short_description": "Concentrated source of fructans.",
+    "long_description": "Onion powder retains concentrated fructans and can be problematic even in relatively small quantities. It is frequently present in packaged foods and seasoning mixes.",
+    "rating_value": 5,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Garlic-Infused Oil",
+    "short_description": "Generally low FODMAP because fructans do not dissolve in oil.",
+    "long_description": "Garlic-infused oil can provide garlic flavor without substantial fructan exposure, provided the garlic solids have been removed. Fructans are water-soluble rather than fat-soluble. Added garlic pieces would change the classification.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Soy Sauce",
+    "short_description": "Generally low FODMAP in typical servings.",
+    "long_description": "Traditional soy sauce is generally low FODMAP because fermentation and processing reduce fermentable carbohydrates. Check flavored varieties for garlic, onion, and high-FODMAP sweeteners.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Tamari",
+    "short_description": "Generally low FODMAP and often wheat-free.",
+    "long_description": "Tamari is a fermented soy sauce that is generally low FODMAP. It is often made without wheat, although formulations vary.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Mayonnaise",
+    "short_description": "Generally low FODMAP in ordinary servings.",
+    "long_description": "Traditional mayonnaise contains oil, egg, and vinegar and is generally low FODMAP. Commercial flavored varieties may include garlic, onion, or other problematic ingredients.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Ketchup",
+    "short_description": "Generally low FODMAP in moderate portions but formulations vary.",
+    "long_description": "Many ketchup products are suitable in small servings. Larger portions and formulations containing onion, garlic, or high-fructose sweeteners may be less suitable.",
+    "rating_value": 2,
+    "category_codes": ["excess_fructose"]
+  },
+  {
+    "name": "Barbecue Sauce",
+    "short_description": "May contain fructans and excess fructose depending on formulation.",
+    "long_description": "Barbecue sauce commonly contains garlic, onion, honey, or high-fructose sweeteners. Some products are low FODMAP in moderate servings, but ingredient lists should be checked.",
+    "rating_value": 3,
+    "category_codes": ["fructans", "excess_fructose"]
+  },
+  {
+    "name": "Mustard",
+    "short_description": "Generally low FODMAP in typical condiment servings.",
+    "long_description": "Plain mustard is generally low FODMAP in ordinary quantities. Honey mustard and specialty blends may contain honey, garlic, or onion.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Hot Sauce",
+    "short_description": "Often low FODMAP but may contain garlic and onion.",
+    "long_description": "Many simple hot sauces contain peppers, vinegar, and salt and are low FODMAP. Commercial varieties may include garlic or onion. Capsaicin can independently aggravate IBS symptoms.",
+    "rating_value": 2,
+    "category_codes": ["spicy"]
+  },
+  {
+    "name": "Salsa",
+    "short_description": "Frequently contains onion and garlic.",
+    "long_description": "Traditional salsa often includes onion and garlic, introducing fructans. Tomato and pepper content is generally less problematic in moderate servings, but recipes vary substantially.",
+    "rating_value": 3,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Hummus",
+    "short_description": "Often contains GOS from chickpeas and fructans from garlic.",
+    "long_description": "Traditional hummus combines chickpeas with garlic, creating potential exposure to both GOS and fructans. Small portions may be tolerated, particularly when made with limited garlic and suitable chickpea portions.",
+    "rating_value": 4,
+    "category_codes": ["gos", "fructans"]
+  },
+  {
+    "name": "Guacamole",
+    "short_description": "Contains sorbitol from avocado and often fructans from onion.",
+    "long_description": "Traditional guacamole contains avocado, which provides sorbitol, and frequently includes onion or garlic, which add fructans. Small portions may be better tolerated than typical restaurant servings.",
+    "rating_value": 3,
+    "category_codes": ["sorbitol", "fructans"]
+  },
+  {
+    "name": "Pizza",
+    "short_description": "Often combines wheat fructans, lactose, and high fat.",
+    "long_description": "Traditional pizza can combine wheat-based crust, cheese, tomato sauce containing garlic or onion, and substantial fat. The overall FODMAP burden and fat content vary by recipe and portion size.",
+    "rating_value": 4,
+    "category_codes": ["fructans", "lactose", "high_fat"]
+  },
+  {
+    "name": "Hamburger",
+    "short_description": "Plain beef is low FODMAP, but buns and toppings may introduce triggers.",
+    "long_description": "A plain beef patty is naturally FODMAP-free. Traditional buns contain wheat fructans, while onions, garlic-based sauces, cheese, and fatty patties may add other digestive triggers.",
+    "rating_value": 3,
+    "category_codes": ["fructans", "high_fat"]
+  },
+  {
+    "name": "French Fries",
+    "short_description": "Potatoes are low FODMAP, but fried preparation adds substantial fat.",
+    "long_description": "Plain potatoes are naturally low FODMAP. Deep frying increases fat content, which may stimulate intestinal activity and aggravate symptoms in individuals sensitive to fatty meals. Seasoning blends may contain garlic and onion.",
+    "rating_value": 3,
+    "category_codes": ["high_fat"]
+  },
+  {
+    "name": "Potato Chips",
+    "short_description": "Plain varieties are generally low FODMAP but high in fat.",
+    "long_description": "Plain potato chips contain low-FODMAP potatoes but substantial fat. Flavored varieties may include onion powder, garlic powder, or lactose-containing seasonings.",
+    "rating_value": 2,
+    "category_codes": ["high_fat"]
+  },
+  {
+    "name": "Fried Chicken",
+    "short_description": "Often high in fat and may contain wheat, garlic, and onion.",
+    "long_description": "Fried chicken can combine fatty cooking methods with wheat-based breading and seasoning blends containing garlic and onion. The overall digestive burden depends on preparation and portion size.",
+    "rating_value": 4,
+    "category_codes": ["high_fat", "fructans"]
+  },
+  {
+    "name": "Pancakes",
+    "short_description": "Often contain wheat fructans and lactose.",
+    "long_description": "Traditional pancakes commonly contain wheat flour and milk, introducing fructans and lactose. Butter and syrup add additional fat and sugar, while portion size can increase the overall digestive load.",
+    "rating_value": 3,
+    "category_codes": ["fructans", "lactose", "high_fat"]
+  },
+  {
+    "name": "Waffles",
+    "short_description": "Often contain wheat, dairy, and substantial fat.",
+    "long_description": "Traditional waffles are typically made with wheat flour, milk, eggs, and butter. They may contain fructans and lactose, while their fat content can independently affect digestive symptoms.",
+    "rating_value": 3,
+    "category_codes": ["fructans", "lactose", "high_fat"]
+  },
+  {
+    "name": "Macaroni and Cheese",
+    "short_description": "Combines wheat fructans, lactose, and substantial fat.",
+    "long_description": "Traditional macaroni and cheese contains wheat pasta, dairy, and often butter or cream. It can provide a significant combination of fermentable carbohydrates and fat.",
+    "rating_value": 4,
+    "category_codes": ["fructans", "lactose", "high_fat"]
+  },
+  {
+    "name": "Ice Cream Sandwich",
+    "short_description": "Combines lactose, wheat fructans, and fat.",
+    "long_description": "Ice cream sandwiches contain dairy-based ice cream and wheat-based cookies or wafers. They can introduce multiple potential digestive triggers in a single serving.",
+    "rating_value": 4,
+    "category_codes": ["lactose", "fructans", "high_fat"]
+  },
+  {
+    "name": "Garlic Bread",
+    "short_description": "High in fructans and often substantial in fat.",
+    "long_description": "Garlic bread combines garlic fructans with wheat-based bread. Butter or oil adds substantial fat, creating multiple potential triggers for people with IBS.",
+    "rating_value": 5,
+    "category_codes": ["fructans", "high_fat"]
+  },
+  {
+    "name": "Onion Rings",
+    "short_description": "Contain onion fructans and are typically deep-fried.",
+    "long_description": "Onion rings combine fructan-rich onion with wheat-based breading and substantial frying fat. They can be particularly problematic for individuals sensitive to multiple dietary triggers.",
+    "rating_value": 5,
+    "category_codes": ["fructans", "high_fat"]
+  },
+  {
+    "name": "Baked Beans",
+    "short_description": "Often high in GOS, fructans, and added sugars.",
+    "long_description": "Baked beans commonly contain navy beans, which are rich in GOS. Commercial sauces may also include onion, garlic, and sweeteners that add further digestive triggers.",
+    "rating_value": 4,
+    "category_codes": ["gos", "fructans"]
+  },
+  {
+    "name": "Granola",
+    "short_description": "May contain fructans, honey, dried fruit, and other fermentable ingredients.",
+    "long_description": "Granola formulations vary considerably. Wheat, dried fruit, honey, chicory root fiber, and inulin can introduce significant FODMAP content. Plain oat-based versions without these ingredients may be more suitable.",
+    "rating_value": 3,
+    "category_codes": ["fructans", "excess_fructose"]
+  },
+  {
+    "name": "Protein Bars",
+    "short_description": "Frequently contain inulin and sugar alcohols.",
+    "long_description": "Many commercial protein bars contain chicory root fiber, inulin, sorbitol, maltitol, or other fermentable ingredients. These additives can cause substantial gas, bloating, and diarrhea.",
+    "rating_value": 4,
+    "category_codes": ["fructans", "sorbitol"]
+  },
+  {
+    "name": "Breakfast Cereal (Wheat-Based)",
+    "short_description": "May contain fructans and other fermentable carbohydrates.",
+    "long_description": "Wheat-based cereals frequently contain fructans. Additional ingredients such as honey, dried fruit, inulin, and milk can increase the overall digestive burden.",
+    "rating_value": 3,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Corn Flakes",
+    "short_description": "Generally low FODMAP in typical servings.",
+    "long_description": "Plain corn flakes are generally suitable in moderate servings. Added honey, dried fruit, milk powder, and sweeteners can change their digestive profile.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Popcorn",
+    "short_description": "Generally low FODMAP in ordinary servings.",
+    "long_description": "Plain popcorn is generally low FODMAP and provides fiber. Large quantities, added butter, and flavored seasoning blends may contribute to digestive symptoms.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Pretzels",
+    "short_description": "Traditional wheat pretzels contain fructans.",
+    "long_description": "Most traditional pretzels are made from wheat flour and contain fructans. Portion size matters, and gluten-free alternatives may be more suitable.",
+    "rating_value": 2,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Crackers (Wheat)",
+    "short_description": "Contain wheat fructans and may be problematic in larger portions.",
+    "long_description": "Traditional wheat crackers contain fructans. Some products also contain onion powder, garlic powder, or inulin, increasing their potential digestive burden.",
+    "rating_value": 2,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Sourdough Bread (Traditional)",
+    "short_description": "May have reduced fructan content compared with conventional wheat bread.",
+    "long_description": "Traditional sourdough fermentation can reduce fructans through microbial activity. However, fermentation duration, flour type, and production methods vary, so not all sourdough bread is low FODMAP.",
+    "rating_value": 2,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Spicy Peppers",
+    "short_description": "Generally low FODMAP but contain capsaicin.",
+    "long_description": "Fresh chili peppers generally contain little of the major FODMAP carbohydrates. Capsaicin can independently stimulate gastrointestinal sensation and motility, potentially aggravating IBS symptoms.",
+    "rating_value": 2,
+    "category_codes": ["spicy"]
+  },
+  {
+    "name": "Jalapenos",
+    "short_description": "Generally low FODMAP but may aggravate symptoms through capsaicin.",
+    "long_description": "Jalapenos are generally low in FODMAPs in typical servings. Their capsaicin content can trigger burning sensations and increase gastrointestinal discomfort in sensitive individuals.",
+    "rating_value": 2,
+    "category_codes": ["spicy"]
+  },
+  {
+    "name": "Black Pepper",
+    "short_description": "Low FODMAP in ordinary seasoning quantities.",
+    "long_description": "Black pepper does not contain significant FODMAP carbohydrates in normal seasoning quantities. Large amounts may irritate the gastrointestinal tract in sensitive individuals.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Curry",
+    "short_description": "Often contains onion and garlic, which contribute fructans.",
+    "long_description": "Traditional curry recipes frequently include onion and garlic, and some use high-fat coconut milk or cream. The FODMAP content varies substantially by recipe, while chili spices can introduce an additional trigger.",
+    "rating_value": 3,
+    "category_codes": ["fructans", "high_fat", "spicy"]
+  },
+  {
+    "name": "Chili Con Carne",
+    "short_description": "Often contains GOS, fructans, and spicy ingredients.",
+    "long_description": "Traditional chili frequently contains beans, onion, garlic, and chili peppers. These ingredients introduce GOS, fructans, and capsaicin, creating multiple potential digestive triggers.",
+    "rating_value": 4,
+    "category_codes": ["gos", "fructans", "spicy"]
+  },
+  {
+    "name": "Chicken Noodle Soup",
+    "short_description": "May contain wheat, onion, and garlic.",
+    "long_description": "Commercial and homemade chicken noodle soups often contain wheat noodles, onion, and garlic. Broth and seasoning ingredients can contribute additional FODMAPs.",
+    "rating_value": 3,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Bone Broth",
+    "short_description": "Generally low FODMAP when made without onion or garlic.",
+    "long_description": "Plain bone broth contains little fermentable carbohydrate. Commercial products frequently include onion, garlic, or vegetable concentrates, which can introduce fructans.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Vegetable Broth",
+    "short_description": "Often contains onion and garlic.",
+    "long_description": "Commercial vegetable broths frequently use onion, garlic, celery, and other vegetables that may contribute fructans or polyols. Low-FODMAP formulations are available, but ingredients should be checked.",
+    "rating_value": 3,
+    "category_codes": ["fructans", "mannitol"]
+  },
+  {
+    "name": "Cream-Based Soup",
+    "short_description": "May combine lactose, fat, and high-FODMAP vegetables.",
+    "long_description": "Cream-based soups frequently contain milk or cream, along with onion, garlic, and vegetables such as cauliflower. Their overall FODMAP and fat content depends on the recipe.",
+    "rating_value": 4,
+    "category_codes": ["lactose", "high_fat", "fructans"]
+  },
+  {
+    "name": "Miso",
+    "short_description": "Generally low FODMAP in moderate servings.",
+    "long_description": "Miso is a fermented soybean paste. Fermentation can reduce fermentable carbohydrates, making modest servings generally suitable. Larger portions and products with added ingredients may differ.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Pickles",
+    "short_description": "Generally low FODMAP when made without garlic.",
+    "long_description": "Plain pickled cucumbers are generally low FODMAP. Garlic-containing pickles and sweetened products with high-fructose ingredients may be less suitable.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Sauerkraut",
+    "short_description": "Fermented cabbage that can be tolerated in small servings.",
+    "long_description": "Sauerkraut is fermented cabbage and may contain reduced levels of some fermentable carbohydrates. However, portion size and added ingredients matter, and fermentation can also produce other compounds that affect tolerance.",
+    "rating_value": 2,
+    "category_codes": []
+  },
+  {
+    "name": "Kimchi",
+    "short_description": "Often contains garlic and onion, making it high in fructans.",
+    "long_description": "Traditional kimchi commonly contains garlic, onion, and other alliums. Fermentation does not necessarily eliminate the fructans, and chili may provide an additional digestive trigger.",
+    "rating_value": 4,
+    "category_codes": ["fructans", "spicy"]
+  },
+  {
+    "name": "Apple Sauce",
+    "short_description": "Contains excess fructose and sorbitol.",
+    "long_description": "Apple sauce retains the fermentable sugars found in apples, including excess fructose and sorbitol. Cooking does not reliably eliminate these carbohydrates.",
+    "rating_value": 4,
+    "category_codes": ["excess_fructose", "sorbitol"]
+  },
+  {
+    "name": "Fruit Smoothie",
+    "short_description": "FODMAP content varies with fruit selection and serving size.",
+    "long_description": "Smoothies can combine several fruit servings into one concentrated drink. Apples, pears, mango, and other high-FODMAP fruits can create a substantial fermentable carbohydrate load. Dairy and sweeteners may add further triggers.",
+    "rating_value": 3,
+    "category_codes": ["excess_fructose", "sorbitol"]
+  },
+  {
+    "name": "Green Smoothie",
+    "short_description": "Can be low FODMAP or high FODMAP depending on ingredients.",
+    "long_description": "Green smoothies made with spinach, cucumber, kiwi, and suitable liquids can be low FODMAP. Those containing apples, pears, avocado, or high-FODMAP protein additives may be problematic.",
+    "rating_value": 2,
+    "category_codes": []
+  },
+  {
+    "name": "Pesto",
+    "short_description": "Traditional pesto may contain garlic and substantial fat.",
+    "long_description": "Traditional pesto combines basil, garlic, olive oil, nuts, and cheese. Garlic contributes fructans, while oil and nuts add substantial fat. Garlic-free versions can be more suitable.",
+    "rating_value": 3,
+    "category_codes": ["fructans", "high_fat"]
+  },
+  {
+    "name": "Alfredo Sauce",
+    "short_description": "High in fat and may contain lactose.",
+    "long_description": "Traditional Alfredo sauce contains butter, cream, and cheese. Its substantial fat content and potential lactose exposure can make it problematic for individuals with IBS-D.",
+    "rating_value": 4,
+    "category_codes": ["lactose", "high_fat"]
+  },
+  {
+    "name": "Marinara Sauce",
+    "short_description": "Frequently contains onion and garlic fructans.",
+    "long_description": "Many marinara sauces contain garlic and onion, which contribute fructans. Tomato itself is generally less problematic in moderate servings, making ingredient selection important.",
+    "rating_value": 3,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Salad Dressing (Vinaigrette)",
+    "short_description": "Often low FODMAP but may contain garlic, onion, or honey.",
+    "long_description": "Simple oil-and-vinegar dressings are generally low FODMAP. Commercial vinaigrettes may contain garlic, onion, honey, apple concentrate, or other ingredients that change their classification.",
+    "rating_value": 2,
+    "category_codes": []
+  },
+  {
+    "name": "Ranch Dressing",
+    "short_description": "May contain lactose, garlic, and onion.",
+    "long_description": "Traditional ranch dressing often includes dairy ingredients, garlic, and onion. It may introduce lactose and fructans, while its fat content can independently contribute to symptoms.",
+    "rating_value": 3,
+    "category_codes": ["lactose", "fructans", "high_fat"]
+  },
+  {
+    "name": "Caesar Dressing",
+    "short_description": "Often contains garlic and substantial fat.",
+    "long_description": "Traditional Caesar dressing frequently contains garlic, cheese, egg, and oil. Garlic contributes fructans, while the fat content may be significant. Commercial formulations vary.",
+    "rating_value": 3,
+    "category_codes": ["fructans", "high_fat"]
+  },
+  {
+    "name": "Olive Oil",
+    "short_description": "FODMAP-free but high in fat.",
+    "long_description": "Olive oil contains no fermentable carbohydrates and is suitable from a FODMAP perspective. However, large quantities of dietary fat can stimulate intestinal activity and aggravate diarrhea in susceptible individuals.",
+    "rating_value": 2,
+    "category_codes": ["high_fat"]
+  },
+  {
+    "name": "Coconut Oil",
+    "short_description": "FODMAP-free but contains concentrated dietary fat.",
+    "long_description": "Coconut oil contains no FODMAP carbohydrates. Its high fat concentration may nevertheless aggravate gastrointestinal symptoms when consumed in large quantities.",
+    "rating_value": 2,
+    "category_codes": ["high_fat"]
+  },
+  {
+    "name": "Vegetable Oil",
+    "short_description": "FODMAP-free but high in fat.",
+    "long_description": "Plain vegetable oils contain no fermentable carbohydrates. Large quantities of added oil or deep-fried foods may increase intestinal activity and worsen symptoms in fat-sensitive individuals.",
+    "rating_value": 2,
+    "category_codes": ["high_fat"]
+  },
+  {
+    "name": "Avocado Oil",
+    "short_description": "FODMAP-free but high in fat.",
+    "long_description": "Avocado oil contains no significant fermentable carbohydrates because the sugars and polyols present in whole avocado are not present in meaningful amounts in purified oil. Its high fat content may still matter.",
+    "rating_value": 2,
+    "category_codes": ["high_fat"]
+  },
+  {
+    "name": "Ghee",
+    "short_description": "Very low in lactose but high in fat.",
+    "long_description": "Ghee is clarified butter with most milk solids removed. It is generally very low in lactose and suitable from a FODMAP perspective, although its high fat content may trigger symptoms.",
+    "rating_value": 2,
+    "category_codes": ["high_fat"]
+  },
+  {
+    "name": "Avocado Toast",
+    "short_description": "Combines avocado sorbitol with possible wheat fructans.",
+    "long_description": "Avocado toast combines avocado, which contains sorbitol, with bread that may contain wheat fructans. Portion sizes of both ingredients influence the overall FODMAP burden.",
+    "rating_value": 3,
+    "category_codes": ["sorbitol", "fructans"]
+  },
+  {
+    "name": "Oatmeal with Milk",
+    "short_description": "Generally low FODMAP when prepared with suitable portions and lactose-free milk.",
+    "long_description": "Oats are generally low FODMAP in moderate servings, but regular cow's milk introduces lactose. Large oat portions can also increase fermentable carbohydrate exposure.",
+    "rating_value": 2,
+    "category_codes": ["lactose"]
+  },
+  {
+    "name": "Breakfast Sausage",
+    "short_description": "Often contains garlic, onion, and substantial fat.",
+    "long_description": "Breakfast sausage commonly contains garlic, onion, seasonings, and relatively high amounts of fat. Ingredient formulations vary, and plain unseasoned meat would have a different classification.",
+    "rating_value": 3,
+    "category_codes": ["fructans", "high_fat"]
+  },
+  {
+    "name": "Bacon and Eggs",
+    "short_description": "Low FODMAP ingredients but potentially high in fat.",
+    "long_description": "Eggs are naturally FODMAP-free and plain bacon contains no significant FODMAP carbohydrates. However, bacon fat, butter, and other cooking fats can make the overall meal relatively high in fat.",
+    "rating_value": 2,
+    "category_codes": ["high_fat"]
+  },
+  {
+    "name": "Spaghetti with Meat Sauce",
+    "short_description": "Often combines wheat fructans, garlic, onion, and fat.",
+    "long_description": "Traditional spaghetti with meat sauce can contain wheat pasta, onion, garlic, and fatty meat. The combination can introduce several potential digestive triggers, although suitable ingredient substitutions can make the meal lower FODMAP.",
+    "rating_value": 4,
+    "category_codes": ["fructans", "high_fat"]
+  },
+  {
+    "name": "Fish and Chips",
+    "short_description": "Generally low-FODMAP base ingredients but often very high in fat.",
+    "long_description": "Plain fish and potatoes contain little FODMAP carbohydrate, but deep-frying adds substantial fat. Breading may contain wheat, and restaurant tartar sauce or seasonings may contain additional triggers.",
+    "rating_value": 3,
+    "category_codes": ["high_fat", "fructans"]
+  },
+  {
+    "name": "Nachos",
+    "short_description": "May combine low-FODMAP corn with high-fat dairy, beans, and onion.",
+    "long_description": "Plain corn chips are generally low FODMAP, but nachos frequently include beans, cheese, sour cream, salsa, and onion. These toppings can introduce GOS, lactose, fructans, and substantial fat.",
+    "rating_value": 4,
+    "category_codes": ["gos", "lactose", "fructans", "high_fat"]
+  },
+  {
+    "name": "Burrito",
+    "short_description": "Often contains wheat, beans, onion, garlic, and dairy.",
+    "long_description": "Traditional burritos can combine wheat tortillas, beans, onion, garlic, cheese, sour cream, and fatty meat. Ingredient selection and portion size substantially influence FODMAP exposure.",
+    "rating_value": 4,
+    "category_codes": ["fructans", "gos", "lactose", "high_fat"]
+  },
+  {
+    "name": "Sushi (Plain Fish and Rice)",
+    "short_description": "Generally low FODMAP when made with plain fish and rice.",
+    "long_description": "Plain sushi made with rice and fish is generally low FODMAP. Some fillings, sauces, marinades, and toppings contain avocado, onion, garlic, or high-FODMAP sweeteners.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Ramen",
+    "short_description": "Often contains wheat noodles, garlic, and onion.",
+    "long_description": "Traditional ramen frequently contains wheat noodles and broth flavored with garlic and onion. Rich broths may also contain substantial fat, creating several possible digestive triggers.",
+    "rating_value": 4,
+    "category_codes": ["fructans", "high_fat"]
+  },
+  {
+    "name": "Pho",
+    "short_description": "Rice noodles are low FODMAP but broth may contain onion and garlic.",
+    "long_description": "Traditional pho uses rice noodles, which are generally low FODMAP. However, broth frequently includes onion and garlic, and some preparations contain other high-FODMAP ingredients.",
+    "rating_value": 2,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Falafel",
+    "short_description": "Often high in GOS and may contain garlic and onion.",
+    "long_description": "Falafel is typically made from chickpeas or fava beans, both of which contain fermentable oligosaccharides. Garlic and onion are also common ingredients, increasing its FODMAP burden.",
+    "rating_value": 4,
+    "category_codes": ["gos", "fructans"]
+  },
+  {
+    "name": "Fried Rice",
+    "short_description": "Rice is low FODMAP but added garlic and onion are common.",
+    "long_description": "Plain rice is low FODMAP, but fried rice frequently includes garlic, onion, vegetables, and sauces. Restaurant versions may also contain substantial oil.",
+    "rating_value": 3,
+    "category_codes": ["fructans", "high_fat"]
+  },
+  {
+    "name": "Stuffing",
+    "short_description": "Often contains wheat bread, onion, and garlic.",
+    "long_description": "Traditional stuffing combines wheat bread with onion, garlic, and sometimes celery. These ingredients can contribute fructans and mannitol, while butter adds fat.",
+    "rating_value": 4,
+    "category_codes": ["fructans", "mannitol", "high_fat"]
+  },
+  {
+    "name": "Gravy",
+    "short_description": "May contain wheat, onion, garlic, and substantial fat.",
+    "long_description": "Traditional gravy often uses wheat flour, meat drippings, onion, and garlic. Commercial products vary, and ingredient labels should be checked for added fructans.",
+    "rating_value": 3,
+    "category_codes": ["fructans", "high_fat"]
+  },
+  {
+    "name": "Mashed Potatoes",
+    "short_description": "Potatoes are low FODMAP but dairy additions may introduce lactose and fat.",
+    "long_description": "Plain potatoes are low FODMAP. Traditional mashed potatoes often contain milk, cream, and butter, potentially introducing lactose and substantial fat.",
+    "rating_value": 2,
+    "category_codes": ["lactose", "high_fat"]
+  },
+  {
+    "name": "Sweet Potato Fries",
+    "short_description": "Contain mannitol and are often high in fat.",
+    "long_description": "Sweet potatoes contain mannitol, which can become problematic at larger serving sizes. Deep-frying adds fat that may independently aggravate IBS symptoms.",
+    "rating_value": 3,
+    "category_codes": ["mannitol", "high_fat"]
+  },
+  {
+    "name": "Apple Pie",
+    "short_description": "Combines apple fructose and sorbitol with wheat fructans.",
+    "long_description": "Apple pie contains apples, which are high in excess fructose and sorbitol, along with a wheat-based crust. Butter and sugar add further digestive considerations.",
+    "rating_value": 5,
+    "category_codes": ["excess_fructose", "sorbitol", "fructans", "high_fat"]
+  },
+  {
+    "name": "Cheesecake",
+    "short_description": "Often contains lactose and substantial fat.",
+    "long_description": "Traditional cheesecake combines cream cheese, dairy, sugar, and a wheat-based crust. Its lactose and fat content can make it problematic for individuals with IBS.",
+    "rating_value": 4,
+    "category_codes": ["lactose", "high_fat", "fructans"]
+  },
+  {
+    "name": "Donuts",
+    "short_description": "Often contain wheat fructans, dairy, and substantial fat.",
+    "long_description": "Traditional donuts contain wheat flour and are often fried or prepared with butter and milk. They can combine fructans, lactose, and high fat content.",
+    "rating_value": 4,
+    "category_codes": ["fructans", "lactose", "high_fat"]
+  },
+  {
+    "name": "Cookies",
+    "short_description": "May contain wheat fructans, dairy, and high fat.",
+    "long_description": "Many cookies contain wheat flour, butter, milk solids, and other ingredients that may contribute to digestive symptoms. Recipes and serving sizes vary substantially.",
+    "rating_value": 3,
+    "category_codes": ["fructans", "lactose", "high_fat"]
+  },
+  {
+    "name": "Brownies",
+    "short_description": "Often contain wheat, dairy, and substantial fat.",
+    "long_description": "Traditional brownies contain wheat flour, butter, chocolate, and sugar. Larger servings can provide substantial fat and may include lactose from chocolate or dairy ingredients.",
+    "rating_value": 3,
+    "category_codes": ["fructans", "lactose", "high_fat"]
+  },
+  {
+    "name": "Ice Cream (Lactose-Free)",
+    "short_description": "Avoids lactose but can still be high in fat.",
+    "long_description": "Lactose-free ice cream has had lactose removed or broken down, reducing its FODMAP burden. Its fat content and other ingredients may still contribute to digestive symptoms.",
+    "rating_value": 2,
+    "category_codes": ["high_fat"]
+  },
+  {
+    "name": "Frozen Yogurt",
+    "short_description": "May contain lactose and substantial sugar.",
+    "long_description": "Frozen yogurt retains variable amounts of lactose, depending on processing and formulation. Toppings and sweeteners may add additional FODMAPs.",
+    "rating_value": 3,
+    "category_codes": ["lactose"]
+  },
+  {
+    "name": "Fruit Jam",
+    "short_description": "FODMAP content depends on fruit and sweetener ingredients.",
+    "long_description": "Jam made from low-FODMAP fruits can be suitable in moderate portions. Apple, pear, mango, honey, and concentrated fruit juices can introduce excess fructose or sorbitol.",
+    "rating_value": 2,
+    "category_codes": []
+  },
+  {
+    "name": "Orange Marmalade",
+    "short_description": "Generally low FODMAP in moderate servings.",
+    "long_description": "Traditional orange marmalade is generally low FODMAP in moderate quantities. Large portions may contribute excess sugar, and commercial formulations vary.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Marshmallows",
+    "short_description": "Generally low FODMAP in moderate portions.",
+    "long_description": "Traditional marshmallows are primarily made from sugar, gelatin, and corn syrup. They are generally low FODMAP, although large quantities can cause other digestive discomfort.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Gummy Candy (Sugar-Free)",
+    "short_description": "Often contains sugar alcohols that can cause diarrhea.",
+    "long_description": "Sugar-free gummy candies frequently contain sorbitol, maltitol, mannitol, or other polyols. These poorly absorbed sweeteners can cause osmotic diarrhea, gas, and bloating.",
+    "rating_value": 5,
+    "category_codes": ["sorbitol", "mannitol"]
+  },
+  {
+    "name": "Regular Gummy Candy",
+    "short_description": "Generally low FODMAP but can contain concentrated sugars.",
+    "long_description": "Traditional gummy candy is primarily sugar and gelatin and is generally low FODMAP in moderate servings. Excessive quantities may cause nonspecific gastrointestinal discomfort.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Licorice Candy",
+    "short_description": "May contain wheat flour and fermentable ingredients.",
+    "long_description": "Traditional licorice products vary in composition and may contain wheat flour, molasses, and other ingredients. Sugar-free versions may contain polyols that can cause digestive symptoms.",
+    "rating_value": 2,
+    "category_codes": []
+  },
+  {
+    "name": "Garlic and Herb Seasoning",
+    "short_description": "Frequently contains concentrated fructans from garlic and onion.",
+    "long_description": "Commercial garlic and herb seasoning blends commonly contain garlic powder or onion powder. These concentrated ingredients can contribute significant fructans even when used in relatively small amounts.",
+    "rating_value": 5,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Italian Seasoning",
+    "short_description": "Pure herb blends are generally low FODMAP.",
+    "long_description": "Traditional Italian seasoning made from dried herbs such as oregano, basil, rosemary, and thyme is generally low FODMAP. Commercial blends may add garlic or onion powder.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Fresh Basil",
+    "short_description": "Low FODMAP in normal culinary servings.",
+    "long_description": "Fresh basil is generally low FODMAP and can be used to flavor meals without significant fermentable carbohydrate exposure.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Fresh Parsley",
+    "short_description": "Low FODMAP in normal culinary servings.",
+    "long_description": "Fresh parsley is generally low FODMAP and suitable for seasoning meals, salads, and sauces.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Fresh Cilantro",
+    "short_description": "Low FODMAP in typical culinary quantities.",
+    "long_description": "Fresh cilantro contains little fermentable carbohydrate in normal culinary portions. It is a useful way to add flavor without relying on garlic or onion.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Fresh Ginger",
+    "short_description": "Generally low FODMAP in culinary quantities.",
+    "long_description": "Fresh ginger is generally suitable in normal culinary quantities. It can be used to flavor meals without introducing significant amounts of the major FODMAP carbohydrates.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Fresh Turmeric",
+    "short_description": "Generally low FODMAP in normal culinary quantities.",
+    "long_description": "Turmeric used as a spice is generally low FODMAP. Concentrated supplements and large medicinal doses are not equivalent to normal food portions.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Oregano",
+    "short_description": "Low FODMAP in ordinary seasoning quantities.",
+    "long_description": "Dried oregano is generally suitable in culinary amounts and can provide flavor without significant FODMAP exposure.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Cinnamon",
+    "short_description": "Generally low FODMAP in ordinary seasoning quantities.",
+    "long_description": "Cinnamon contains minimal fermentable carbohydrate in typical seasoning amounts and is generally suitable for low-FODMAP diets.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Cocoa Powder",
+    "short_description": "Generally low FODMAP in moderate servings.",
+    "long_description": "Unsweetened cocoa powder is generally suitable in moderate servings. Added milk, sweeteners, and other ingredients can change the FODMAP classification of prepared cocoa products.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Protein Powder (Plant-Based)",
+    "short_description": "May contain GOS, fructans, and added sugar alcohols.",
+    "long_description": "Plant-based protein powders can contain pea, soy, or other protein sources along with inulin, chicory root fiber, and sugar alcohols. Formulations vary substantially and should be evaluated by ingredient list.",
+    "rating_value": 3,
+    "category_codes": ["gos", "fructans", "sorbitol"]
+  },
+  {
+    "name": "Pea Protein",
+    "short_description": "FODMAP content varies with processing and concentration.",
+    "long_description": "Pea protein isolates may contain less GOS than whole peas because processing removes much of the fermentable carbohydrate. Concentrates and less-refined products may retain more. Product-specific testing is preferable.",
+    "rating_value": 2,
+    "category_codes": ["gos"]
+  },
+  {
+    "name": "Fiber Supplement (Psyllium)",
+    "short_description": "Generally low FODMAP and often useful for stool regulation.",
+    "long_description": "Psyllium is a soluble, gel-forming fiber that is generally low FODMAP. It can help regulate stool consistency in some individuals with IBS, although dose increases should be gradual and adequate fluid intake is important.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Fiber Supplement (Inulin)",
+    "short_description": "Highly fermentable fructan fiber that can worsen gas and bloating.",
+    "long_description": "Inulin supplements provide concentrated fructans. They are frequently added to fiber products and can produce substantial fermentation, gas, and bloating in individuals with IBS.",
+    "rating_value": 5,
+    "category_codes": ["fructans"]
+  },
+  {
+    "name": "Probiotic Yogurt",
+    "short_description": "Contains variable lactose and may be better tolerated depending on cultures.",
+    "long_description": "Probiotic yogurt contains live bacterial cultures that may assist lactose digestion, but the product still contains variable amounts of lactose. It should not automatically be considered lactose-free.",
+    "rating_value": 2,
+    "category_codes": ["lactose"]
+  },
+  {
+    "name": "Sauerkraut Juice",
+    "short_description": "FODMAP content varies and may be more concentrated than the solid food.",
+    "long_description": "Fermented vegetable juice can contain variable quantities of fermentable carbohydrates, organic acids, and other fermentation products. Its effects are not equivalent to those of ordinary low-FODMAP beverages.",
+    "rating_value": 0,
+    "category_codes": []
+  },
+  {
+    "name": "Carbonated Water",
+    "short_description": "FODMAP-free but carbonation may contribute to bloating.",
+    "long_description": "Plain carbonated water contains no fermentable carbohydrates. Carbon dioxide can increase belching, intestinal gas sensations, and bloating in susceptible individuals.",
+    "rating_value": 1,
+    "category_codes": []
+  },
+  {
+    "name": "Still Water",
+    "short_description": "FODMAP-free and generally well tolerated.",
+    "long_description": "Plain water contains no FODMAP carbohydrates or common dietary triggers. It is suitable for hydration during a low-FODMAP diet.",
+    "rating_value": 1,
+    "category_codes": []
+  }
+]

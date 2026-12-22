@@ -1,7 +1,9 @@
 Rails.application.routes.draw do
   root "home#index"
   resources :categories, only: %i[index show]
-  resources :foods, only: %i[show]
+  resources :foods, only: %i[show] do
+    collection { get :autocomplete }
+  end
   get "search", to: "home#search", as: :search
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 

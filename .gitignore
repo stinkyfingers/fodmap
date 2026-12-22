@@ -34,3 +34,5 @@
 /config/*.key
 
 /CLAUDE.local.md
+
+/plans/*

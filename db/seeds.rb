@@ -165,3 +165,17 @@ ratings.each do |attributes|
     rating.assign_attributes(attributes)
   end
 end
+
+
+foods = JSON.parse(File.read(Rails.root.join('db', 'data', 'foods.json')))
+foods.each do |attributes|
+  rating = Rating.find_by!(value: attributes["rating_value"])
+  categories = Category.where(code: attributes["category_codes"])
+  Food.find_or_create_by!(name: attributes["name"].downcase) do |food|
+    food.name = attributes["name"].downcase
+    food.short_description = attributes["short_description"]
+    food.long_description = attributes["long_description"]
+    food.rating = rating
+    food.categories = categories
+  end
+end
